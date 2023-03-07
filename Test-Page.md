@@ -9,3 +9,4 @@ Liste von Dingen:
 
 Asset
 https://github.com/Balardie/raylibstarter-minimal/blob/main/assets/graphics/eva.png
+https://github.com/Balardie/raylibstarter-minimal/blob/main/assets/graphics/eva.png?raw=true
